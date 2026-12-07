@@ -1,0 +1,31 @@
+새온누리 홈페이지 SEO v6
+
+현재 임시 사이트 주소
+https://www.saeonnuri.com/
+
+이번 버전에 추가된 SEO 설정
+- 각 메뉴별 고유한 title / description
+- canonical 주소
+- Open Graph 메타태그
+- 검색엔진 robots 설정
+- robots.txt
+- sitemap.xml
+- 부동산 중개업 LocalBusiness / RealEstateAgent 구조화 데이터
+- 404 페이지
+- 매물 템플릿 페이지 noindex 처리
+
+배포 후 확인 주소
+https://www.saeonnuri.com/robots.txt
+https://www.saeonnuri.com/sitemap.xml
+
+다음 단계
+1. Cloudflare에 v6 ZIP 재배포
+2. 실제 사이트가 정상인지 확인
+3. 네이버 서치어드바이저에 사이트 등록
+4. 사이트 소유확인
+5. sitemap.xml 제출
+6. robots.txt 수집 확인
+
+주의
+현재 canonical/sitemap은 workers.dev 임시 주소 기준입니다.
+나중에 새온누리 전용 도메인을 연결하면 그 도메인으로 한 번 더 바꿔야 합니다.

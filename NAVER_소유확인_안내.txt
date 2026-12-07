@@ -1,0 +1,15 @@
+네이버 서치어드바이저 소유확인용 v14
+
+등록 사이트:
+https://www.saeonnuri.com
+
+HTML 태그:
+<meta name="naver-site-verification" content="a54491370cd13b223e3ea2e3b391baf42fc2162c" />
+
+진행 순서:
+1. Cloudflare Pages에 이 ZIP을 새 배포로 올립니다.
+2. https://www.saeonnuri.com 을 새로고침합니다.
+3. 네이버 서치어드바이저에서 'HTML 태그' 방식을 선택합니다.
+4. '소유확인' 버튼을 누릅니다.
+
+'HTML 파일 업로드' 방식은 선택하지 마세요.
