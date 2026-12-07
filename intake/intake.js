@@ -1,0 +1,1 @@
+(() => {const f=document.getElementById('intake');if(!f)return;f.addEventListener('submit',e=>e.preventDefault());const b=f.querySelector('.submit');if(b){b.disabled=true;b.textContent='온라인 접수 준비 중';}const s=document.getElementById('intake-status');if(s)s.textContent='시험 사이트에서는 접수 내용이 저장되거나 문자가 발송되지 않습니다.';})();
