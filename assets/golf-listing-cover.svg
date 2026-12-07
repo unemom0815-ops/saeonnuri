@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f8f0dd"/>
+    <stop offset="1" stop-color="#dfe9df"/>
+  </linearGradient>
+  <linearGradient id="fair" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#315b3d"/>
+    <stop offset="1" stop-color="#153f2f"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="650" fill="url(#sky)"/>
+<circle cx="930" cy="120" r="70" fill="#d8b66c" opacity=".75"/>
+<path d="M0 360 C240 270 430 310 610 365 C790 420 950 330 1200 250 L1200 650 L0 650 Z" fill="#6c8f64"/>
+<path d="M0 430 C220 360 410 400 610 455 C790 505 980 425 1200 345 L1200 650 L0 650 Z" fill="url(#fair)"/>
+<path d="M480 650 C600 560 650 480 700 410 C740 355 800 315 870 275" stroke="#c6d99c" stroke-width="95" fill="none" opacity=".9"/>
+<path d="M850 420 L850 190" stroke="#f6f3e5" stroke-width="7"/>
+<path d="M850 190 L955 225 L850 260 Z" fill="#a87825"/>
+<ellipse cx="850" cy="420" rx="52" ry="20" fill="#d7cfaa"/>
+<text x="65" y="115" fill="#6f4f18" font-family="Arial, sans-serif" font-size="32" letter-spacing="8">YEONGCHEON · GOLF PROPERTY</text>
+<text x="65" y="175" fill="#123b2d" font-family="Arial, sans-serif" font-size="58" font-weight="700">GOLF BUSINESS PROPERTY</text>
+</svg>
