@@ -52,6 +52,9 @@ function receipt(row) {
   return reply({ok:true,receipt:row.id,customerSms:row.customer_sms,
     message:'접수되었습니다. 담당자가 내용을 확인한 뒤 연락드리겠습니다.'});
 }
+export function redact(s) {
+  return String(s || '').replace(/\d{2,3}[-\s]?\d{3,4}[-\s]?\d{4}/g,'[번호]').replace(/\d{6,}/g,'[번호]').replace(/\s+/g,' ').trim().slice(0,240);
+}
 export async function sendOne(env, to, text, role, id, fetcher = fetch) {
   while (enc.encode(text).length > 1800) text = Array.from(text).slice(0,-1).join('');
   const date = new Date().toISOString(), salt = crypto.randomUUID().replaceAll('-','');
@@ -63,8 +66,9 @@ export async function sendOne(env, to, text, role, id, fetcher = fetch) {
       body:JSON.stringify({messages:[{to,from:env.SOLAPI_SENDER,text,type:'LMS',customFields:{receipt:id,role}}],showMessageList:true})
     });
     const data = await res.json();
-    if (!res.ok) return {state:res.status >= 500 ? 'unknown':'failed',code:String(data.errorCode || res.status).slice(0,80)};
-    if (data.failedMessageList?.length) return {state:'failed',code:String(data.failedMessageList[0].statusCode).slice(0,80)};
+    // Keep only the provider's error code/reason (phone numbers masked) so failed sends can be diagnosed.
+    if (!res.ok) return {state:res.status >= 500 ? 'unknown':'failed',code:String(data.errorCode || res.status).slice(0,80),detail:redact(data.errorMessage)};
+    if (data.failedMessageList?.length) return {state:'failed',code:String(data.failedMessageList[0].statusCode).slice(0,80),detail:redact(data.failedMessageList[0].statusMessage)};
     if (data.groupInfo?.count?.registeredSuccess === 1) return {state:'accepted',groupId:data.groupInfo.groupId || '',messageId:data.messageList?.[0]?.messageId || ''};
     return {state:'unknown',code:'unrecognized_response'};
   } catch { return {state:'unknown',code:'network_or_response_error'}; }

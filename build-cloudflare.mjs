@@ -2,7 +2,7 @@ import {readdir,readFile,writeFile,mkdir,rm,copyFile} from 'node:fs/promises';
 import path from 'node:path';
 const output='dist';
 await rm(output,{recursive:true,force:true});await mkdir(output);
-const excluded=new Set(['dist','.git','.github','functions','server','saeonnuri-api-files','node_modules']);
+const excluded=new Set(['dist','.git','.github','functions','server','saeonnuri-api-files','node_modules','source-photos','README.md','README_UPLOAD.txt','업로드안내.txt','SEO_다음단계.txt','NAVER_소유확인_안내.txt','매물등록_입력양식.txt']);
 async function copy(dir='') {
  for(const entry of await readdir(dir||'.',{withFileTypes:true})) {
   if(!dir && (excluded.has(entry.name)||entry.name==='build-cloudflare.mjs'))continue;
