@@ -28,13 +28,15 @@ header{height:72px;border-bottom:1px solid #eee;background:#fff;display:flex;ali
 .photos{display:flex;justify-content:center;margin-top:24px}.photos img{width:100%;max-width:560px;height:auto;border-radius:12px;border:1px solid #dde6ee;box-shadow:0 8px 24px rgba(19,47,74,.08)}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tags span{font-size:11px;font-weight:700;color:#0c4f91;background:#e6eff8;border-radius:14px;padding:6px 12px}
 .section{padding:38px 0 56px}.title,.article h2{color:#0b426f;font-size:26px;margin:38px 0 13px}.title{font-size:29px;margin-top:0}.article p{font-size:14px;line-height:2;color:#4e5b56;margin:0 0 14px}
+.lead{font-size:15px;line-height:2;color:#3f4d48;background:#f7fbff;border-left:4px solid var(--blue);border-radius:0 9px 9px 0;padding:16px 18px;margin:0 0 6px}
+.photo{margin:22px 0 10px}.photo img{width:100%;max-width:720px;height:auto;margin:0 auto;border-radius:12px;border:1px solid #e2e7ed;box-shadow:0 8px 24px rgba(24,49,74,.07)}.photo figcaption{margin-top:10px;font-size:12px;line-height:1.7;color:#77817c;text-align:center}
 .info-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin:20px 0 28px}.info{border:1px solid var(--line);border-radius:9px;padding:16px;background:#fff}.info span{display:block;font-size:11px;color:#87918c;margin-bottom:6px}.info strong{font-size:17px;color:#0b4334;line-height:1.45}.info.price strong{color:#aa1720}
 .point-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}.point{padding:16px;border:1px solid #e6e1d6;border-radius:9px;background:#fff}.point b{display:block;color:#0c4f91;margin-bottom:7px}.point p{margin:0;font-size:13px;line-height:1.75;color:#5d6964}
 .notice{margin-top:24px;padding:17px 19px;background:#fbf8f1;border-left:4px solid var(--gold);font-size:12px;line-height:1.9;color:#5c6862}
 .cta{margin-top:30px;background:var(--g2);color:#fff;border-radius:10px;padding:27px 30px;display:flex;align-items:center;justify-content:space-between;gap:20px}.cta h2{margin:0;color:#fff;font-size:23px}.cta p{margin:8px 0 0;color:#e9d39b;font-size:13px}.cta a{background:linear-gradient(#c39742,#9d6d20);padding:12px 22px;border-radius:24px;font-weight:800;white-space:nowrap}
 .intake-link{margin-top:14px;padding:14px 18px;border:1px solid #d6e0ea;border-radius:9px;background:#f7fbff;font-size:13px;color:#33495b}.intake-link a{color:#0c4f91;font-weight:800;text-decoration:underline}
 footer{background:#123428;color:#fff}.foot{min-height:145px;display:grid;grid-template-columns:34% 1fr;gap:28px;align-items:center}.foot img{width:340px;max-height:88px;object-fit:contain}.foot div{font-size:11px;line-height:1.9}.foot a.ch{color:#efd080;font-weight:700}
-@media(max-width:800px){.brand img{width:235px}.hero h1{font-size:29px}.info-grid{grid-template-columns:repeat(2,1fr)}.point-grid{grid-template-columns:1fr}.cta{display:block}.cta a{display:inline-block;margin-top:18px}.foot{grid-template-columns:1fr;padding:24px 0}}
+@media(max-width:800px){.brand img{width:235px}.hero h1{font-size:29px}.info-grid{grid-template-columns:repeat(2,1fr)}.point-grid{grid-template-columns:1fr}.cta{display:block}.cta a{display:inline-block;margin-top:18px}.foot{grid-template-columns:1fr;padding:24px 0}.photo img{max-width:100%}}
 @media(max-width:480px){.info-grid{grid-template-columns:1fr}.wrap{width:min(100% - 26px,1120px)}}
 </style>
 <style>@media(min-width:901px){.head{gap:10px}.head nav{gap:12px}.head .brand{width:270px}.contact-top{padding:10px;margin-left:0}}@media(min-width:901px) and (max-width:1150px){.head{flex-wrap:wrap}header{height:auto;min-height:72px}.head nav{order:3;width:100%;justify-content:center;margin:0;flex-wrap:wrap;gap:16px}.head nav a{height:38px}.head .contact-top{margin-left:auto}}@media(max-width:600px){.brand{width:min(260px,75vw)}nav a{height:auto;min-height:38px}body{padding-bottom:70px}}</style><meta name="robots" content="noindex,nofollow">
@@ -65,18 +67,27 @@ footer{background:#123428;color:#fff}.foot{min-height:145px;display:grid;grid-te
 <div class="info"><span>입찰보증금</span><strong>7,644,000원</strong></div>
 </div>
 
-<h2>물건 현황</h2>
-<p>대지권은 27.26㎡로 대지 413㎡ 가운데 해당 지분이고 전유면적은 64.18㎡입니다. 2019년 12월 17일 사용승인된 철근콘크리트구조 5층 건물의 2층이며 주차 8대와 승강기가 있습니다. 공부상 제2종근린생활시설(교습소)이지만 현황은 주거용 다세대주택으로 이용 중입니다.</p>
-<p>2022년 10월 5일 자진철거 시정명령이 등재된 위반건축물입니다. 공부상 용도와 현황이 달라 원상회복과 이행강제금, 양성화 가능성, 잔금대출 영향을 확인해야 합니다.</p>
+<p class="lead">양산 물금읍 범어리 근린상가 경매 물건이 세 번째 매각기일을 앞두고 있습니다. 울산지방법원 본원 경매2계가 진행하는 2025타경1541 사건으로, 감정가 1억 5,600만 원이 두 차례 유찰을 거치며 최저매각가격 7,644만 원까지 내려왔습니다. 2019년 사용승인된 구분건물 2동 2층 202호로, 공부상 제2종근린생활시설이지만 현황은 주거용 다세대주택으로 이용 중이고 위반건축물로 등재돼 있어 이 부분을 먼저 확인하셔야 합니다.</p>
 
-<h2>입지와 현장 여건</h2>
-<p>대상지는 서남초등학교 북동측 인근으로 단독주택과 다세대주택, 근린생활시설이 섞인 주거지대이고 남동측 폭 약 8m 도로에 접합니다. 차량 진입이 가능하고 교통 사정은 보통입니다.</p>
+<h2>물건 개요</h2>
+<p>사건번호는 울산지방법원 본원 2025타경1541, 담당은 경매2계입니다. 소재지는 경상남도 양산시 물금읍 범어리 647-9 구분건물 2동 2층 202호이고 도로명 주소는 양산시 목화4길 8-7입니다. 물건 종별은 근린상가이며 토지와 건물을 일괄매각합니다. 매각기일은 2027년 1월 11일 월요일 오전 10시입니다.</p>
+<p>대지권은 27.26㎡로 대지 413㎡ 가운데 해당 지분이고 전유면적은 64.18㎡입니다. 2019년 12월 17일 사용승인된 철근콘크리트구조 5층 건물의 2층이며 주차 8대와 승강기가 있습니다. 대상지는 서남초등학교 북동측 인근 주거지대이며 남동측 폭 약 8m 도로에 접합니다. 차량 진입이 가능하고 교통 사정은 보통입니다.</p>
+<figure class="photo"><img src="../../assets/auction-2025ta1541/overview.png" alt="양산 물금읍 범어리 근린상가 경매 2025타경1541 물건 개요" loading="lazy"><figcaption>양산 물금읍 범어리 근린상가 물건 개요 인포그래픽입니다. 감정가·최저매각가격·면적·매각기일 등 공개자료 기준 기본 현황을 정리했습니다.</figcaption></figure>
+<h2>가격과 입찰 조건</h2>
+<p>감정평가액은 156,000,000원으로 율목감정평가가 2025년 11월 14일 가격시점 기준으로 평가했으며, 토지 30퍼센트와 건물 70퍼센트로 구성됩니다. 3차 기일 최저매각가격은 76,440,000원으로 감정가의 49퍼센트 수준이고 입찰보증금은 7,644,000원입니다. 1차 156,000,000원과 2차 109,200,000원이 차례로 유찰됐고, 다음 기일 최저가는 53,508,000원입니다.</p>
+<p>물금읍 근린상가 매각사례는 최근 1년 10건 평균감정가 317,134,000원이 평균 108,273,709원에 낙찰됐습니다. 위반건축물 시정과 임차인 보증금 부담을 함께 놓은 적정 입찰가는 상담에서 검토해 드립니다.</p>
+<figure class="photo"><img src="../../assets/auction-2025ta1541/price.png" alt="양산 물금읍 범어리 근린상가 경매 2025타경1541 가격 및 입찰 일정" loading="lazy"><figcaption>양산 물금읍 범어리 근린상가 가격과 입찰 조건 인포그래픽입니다. 감정가 대비 최저매각가격과 회차별 유찰 흐름을 정리했습니다.</figcaption></figure>
+<h2>권리분석에서 먼저 볼 부분</h2>
+<p>말소기준권리는 2022년 1월 11일 등기된 OO농협 근저당 108,000,000원이고, 배당요구종기일은 2026년 1월 30일입니다. 이후 OO카드와 보험사 가압류, 2025년 11월 6일 임의경매가 이어졌습니다. 채권액 합계는 209,336,381원이고 임의경매 청구금액은 80,001,264원입니다.</p>
+<p>임차인으로 김OO이 기록되어 있습니다. 주거용 전부, 전입일 2022년 1월 25일, 확정일자 2022년 7월 19일, 배당요구 2026년 1월 12일이며 보증금은 40,000,000원, 월 400,000원입니다. 옥션원 임차인 현황의 대항력란에는 없음으로 표기돼 있고 소액임차인으로 분류돼 있으며, 2026년 1월 14일 주택임차권등기가 마쳐졌습니다. 임차권등기는 말소기준권리 뒤에 설정되어 낙찰로 소멸하는 구조이지만, 배당 순위와 보증금 인수 여부는 매각물건명세서로 반드시 다시 확인하셔야 합니다.</p>
+<p>가장 큰 쟁점은 위반건축물입니다. 공부상 제2종근린생활시설을 주택으로 불법 용도변경한 이력으로 2022년 10월 5일 자진철거 시정명령이 등재돼 있습니다. 원상회복과 이행강제금, 잔금대출 영향까지 관할 관청과 금융기관에 확인이 필요합니다.</p>
+<figure class="photo"><img src="../../assets/auction-2025ta1541/rights.png" alt="양산 물금읍 범어리 근린상가 경매 2025타경1541 권리분석 및 체크포인트" loading="lazy"><figcaption>양산 물금읍 범어리 근린상가 권리분석·체크포인트 인포그래픽입니다. 말소기준권리·배당요구종기일·임차인 현황 등 공개자료 기준 내용입니다.</figcaption></figure>
+<h2>입찰 전 확인 사항</h2>
+<p>매각물건명세서로 보증금 배당 순위와 인수 여부, 위반건축물 처리 조건을 확인하시기 바랍니다. 현장에서는 202호의 실제 주거 사용 상태와 누수, 배관, 창호, 방 구조를 점검하셔야 합니다. 승강기와 주차 8대 여건, 도로 접면과 소음, 진입 동선도 함께 보셔야 합니다.</p>
+<p>용도변경 원상회복 비용과 임차인 명도, 수리 범위를 반영한 적정 입찰가는 상담으로 확인하시길 권합니다.</p>
+<figure class="photo"><img src="../../assets/auction-2025ta1541/check.png" alt="양산 물금읍 범어리 근린상가 경매 2025타경1541 현장 확인 사항" loading="lazy"><figcaption>양산 물금읍 범어리 근린상가 현장 확인 사항 인포그래픽입니다. 매각물건명세서와 현장에서 확인할 항목을 정리했습니다.</figcaption></figure>
 
-<h2>권리관계와 점유</h2>
-<p>말소기준권리는 2022년 1월 11일 등기된 OO농협 근저당 108,000,000원이고, 배당요구종기일은 2026년 1월 30일입니다. 같은 날 소유권이전(거래가액 170,000,000원)과 근저당이 접수됐고 이후 OO카드와 보험사 가압류, 2025년 11월 6일 임의경매가 이어졌습니다. 채권액 합계는 209,336,381원이고 임의경매 청구금액은 80,001,264원입니다.</p>
-<p>임차인 김OO은 주거용 전부, 전입일 2022년 1월 25일, 확정일자 2022년 7월 19일, 배당요구 2026년 1월 12일, 보증금 40,000,000원, 월 400,000원으로 기록돼 있습니다. 옥션원 임차인 현황의 대항력란에는 없음으로 표기되어 있고 소액임차인으로 분류돼 있으며, 2026년 1월 14일 주택임차권등기가 마쳐졌습니다. 임차권등기는 말소기준권리 뒤에 설정되어 낙찰로 소멸하는 구조이나, 배당 순위와 보증금 인수 여부는 매각물건명세서로 확인해야 합니다.</p>
-<p>현황조사는 폐문부재로 진행됐고 전입세대에는 세대주 김OO 외 1명이 등재돼 있습니다.</p>
-
+<h2>핵심 체크포인트</h2>
 <div class="point-grid">
 <div class="point"><b>01 위반건축물</b><p>공부상 제2종근린생활시설과 현황 주택의 차이 — 원상회복·이행강제금·양성화를 확인합니다.</p></div>
 <div class="point"><b>02 임차인·보증금</b><p>보증금 4,000만 원 임차인 — 대항력 없음·소액임차인, 배당 순위와 인수 여부를 확인합니다.</p></div>
@@ -86,13 +97,14 @@ footer{background:#123428;color:#fff}.foot{min-height:145px;display:grid;grid-te
 <div class="point"><b>06 건물·설비</b><p>2019년 준공 5층 중 2층 — 승강기·주차 8대·지하 주차장과 소음을 확인합니다.</p></div>
 </div>
 
-<h2>가격과 입찰 판단</h2>
-<p>감정평가액 156,000,000원(토지 30%, 건물 70%)에서 두 차례 유찰되어 3차 기일 최저매각가격은 76,440,000원(감정가의 49%)입니다. 1차 156,000,000원과 2차 109,200,000원이 차례로 유찰됐고, 4차 기일 최저가는 53,508,000원이 예정되어 있습니다. 물금읍 근린상가 매각사례는 최근 1년 10건 평균감정가 317,134,000원이 평균 108,273,709원(35.51%)에 낙찰됐습니다.</p>
-
 <div class="notice"><strong>경매정보 안내</strong><br>
 2026년 12월 24일 옥션원 공개자료를 기준으로 작성했습니다. 법원경매정보(courtauction.go.kr)가 시스템 작업 중이어서 법원 매각공고와의 교차확인은 완료하지 못했습니다. 
+본 글은 2026.12.24 옥션원 조회 기준 공개 자료로 작성한 참고자료입니다. 매각기일과 최저매각가격, 권리관계는 법원 매각공고와 매각물건명세서로 다시 확인하시기 바랍니다.<br>
+
 본 페이지의 면적은 제공자료에 기재된 제곱미터(㎡) 기준으로 표시합니다. 경매 일정과 물건현황은 변경될 수 있으므로 실제 입찰 전 최신 법원자료와 현장상태를 다시 확인하시기 바랍니다.</div>
 
+<h2>새온누리부동산 상담 안내</h2>
+<p>새온누리부동산공인중개사사무소는 부산, 울산, 경남, 경북의 공장, 창고, 토지, 상가 매매와 임대, 아파트와 주택, 빌라 경매, 공매 상담을 진행합니다. 적정 입찰가와 예상 배당, 인수 부담 계산과 매수신청대리 접수까지 함께 검토해 드립니다.</p>
 <div class="cta"><div><h2>양산 물금읍 상가경매 상담</h2><p>사건번호 2025타경1541 · 2027.01.11 매각기일 · 위반건축물·임차권등기 검토</p></div><a href="tel:0553748953">055-374-8953~4</a></div>
 <div class="intake-link">관심 물건의 권리분석·현장 확인·적정 입찰가 상담이 필요하시면 새온누리부동산공인중개사사무소에 <a href="/saeonnuri/intake/">온라인 매물·상담 접수</a> 또는 전화 055-374-8953~4로 문의해 주세요.</div>
 </div></section>

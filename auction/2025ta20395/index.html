@@ -28,13 +28,15 @@ header{height:72px;border-bottom:1px solid #eee;background:#fff;display:flex;ali
 .photos{display:flex;justify-content:center;margin-top:24px}.photos img{width:100%;max-width:560px;height:auto;border-radius:12px;border:1px solid #dde6ee;box-shadow:0 8px 24px rgba(19,47,74,.08)}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tags span{font-size:11px;font-weight:700;color:#0c4f91;background:#e6eff8;border-radius:14px;padding:6px 12px}
 .section{padding:38px 0 56px}.title,.article h2{color:#0b426f;font-size:26px;margin:38px 0 13px}.title{font-size:29px;margin-top:0}.article p{font-size:14px;line-height:2;color:#4e5b56;margin:0 0 14px}
+.lead{font-size:15px;line-height:2;color:#3f4d48;background:#f7fbff;border-left:4px solid var(--blue);border-radius:0 9px 9px 0;padding:16px 18px;margin:0 0 6px}
+.photo{margin:22px 0 10px}.photo img{width:100%;max-width:720px;height:auto;margin:0 auto;border-radius:12px;border:1px solid #e2e7ed;box-shadow:0 8px 24px rgba(24,49,74,.07)}.photo figcaption{margin-top:10px;font-size:12px;line-height:1.7;color:#77817c;text-align:center}
 .info-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin:20px 0 28px}.info{border:1px solid var(--line);border-radius:9px;padding:16px;background:#fff}.info span{display:block;font-size:11px;color:#87918c;margin-bottom:6px}.info strong{font-size:17px;color:#0b4334;line-height:1.45}.info.price strong{color:#aa1720}
 .point-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}.point{padding:16px;border:1px solid #e6e1d6;border-radius:9px;background:#fff}.point b{display:block;color:#0c4f91;margin-bottom:7px}.point p{margin:0;font-size:13px;line-height:1.75;color:#5d6964}
 .notice{margin-top:24px;padding:17px 19px;background:#fbf8f1;border-left:4px solid var(--gold);font-size:12px;line-height:1.9;color:#5c6862}
 .cta{margin-top:30px;background:var(--g2);color:#fff;border-radius:10px;padding:27px 30px;display:flex;align-items:center;justify-content:space-between;gap:20px}.cta h2{margin:0;color:#fff;font-size:23px}.cta p{margin:8px 0 0;color:#e9d39b;font-size:13px}.cta a{background:linear-gradient(#c39742,#9d6d20);padding:12px 22px;border-radius:24px;font-weight:800;white-space:nowrap}
 .intake-link{margin-top:14px;padding:14px 18px;border:1px solid #d6e0ea;border-radius:9px;background:#f7fbff;font-size:13px;color:#33495b}.intake-link a{color:#0c4f91;font-weight:800;text-decoration:underline}
 footer{background:#123428;color:#fff}.foot{min-height:145px;display:grid;grid-template-columns:34% 1fr;gap:28px;align-items:center}.foot img{width:340px;max-height:88px;object-fit:contain}.foot div{font-size:11px;line-height:1.9}.foot a.ch{color:#efd080;font-weight:700}
-@media(max-width:800px){.brand img{width:235px}.hero h1{font-size:29px}.info-grid{grid-template-columns:repeat(2,1fr)}.point-grid{grid-template-columns:1fr}.cta{display:block}.cta a{display:inline-block;margin-top:18px}.foot{grid-template-columns:1fr;padding:24px 0}}
+@media(max-width:800px){.brand img{width:235px}.hero h1{font-size:29px}.info-grid{grid-template-columns:repeat(2,1fr)}.point-grid{grid-template-columns:1fr}.cta{display:block}.cta a{display:inline-block;margin-top:18px}.foot{grid-template-columns:1fr;padding:24px 0}.photo img{max-width:100%}}
 @media(max-width:480px){.info-grid{grid-template-columns:1fr}.wrap{width:min(100% - 26px,1120px)}}
 </style>
 <style>@media(min-width:901px){.head{gap:10px}.head nav{gap:12px}.head .brand{width:270px}.contact-top{padding:10px;margin-left:0}}@media(min-width:901px) and (max-width:1150px){.head{flex-wrap:wrap}header{height:auto;min-height:72px}.head nav{order:3;width:100%;justify-content:center;margin:0;flex-wrap:wrap;gap:16px}.head nav a{height:38px}.head .contact-top{margin-left:auto}}@media(max-width:600px){.brand{width:min(260px,75vw)}nav a{height:auto;min-height:38px}body{padding-bottom:70px}}</style><meta name="robots" content="noindex,nofollow">
@@ -65,17 +67,27 @@ footer{background:#123428;color:#fff}.foot{min-height:145px;display:grid;grid-te
 <div class="info"><span>입찰보증금</span><strong>1,319,900원</strong></div>
 </div>
 
-<h2>물건 현황</h2>
-<p>대지권은 53.39㎡로 대지 1,872.3㎡ 가운데 해당 지분이고 전유면적은 285.9㎡입니다. 1985년 10월 24일 사용승인된 지상 4층 건물의 4층이며 공부상 제2종근린생활시설입니다.</p>
-<p>옥상 조적조 펌프실 10㎡는 제시외 건물로 매각 대상에서 제외됩니다. 현장 조사는 폐문부재로 이뤄졌고 내부에 집기와 비품 일부가 보였으나 대부분 공실로 조사됐습니다.</p>
+<p class="lead">창원 마산회원구 합성동 밀레온빌딩 4층 401호 상가 경매 물건이 열한 번째 매각기일을 앞두고 있습니다. 창원지방법원 마산지원 경매4계가 진행하는 2025타경20395 사건으로, 감정가 3억 1,300만 원이 열 차례 유찰을 거치며 최저매각가격 1,320만 원까지 내려왔습니다. 1985년 사용승인된 4층 건물의 최상층 상가로, 임차인 없이 비어 있는 것으로 조사됐습니다.</p>
 
-<h2>입지와 현장 여건</h2>
-<p>대상지는 마산시외버스터미널 남측 상업용 부동산 밀집 상업지대에 있는 등고평탄한 자루형 토지이고 북서측 소로와 남서측 도로에 접합니다. 차량 접근이 가능하고 교통 사정은 양호합니다. 인근에 창원 무학구역 재건축과 합성2구역 재개발이 추진되고 있습니다.</p>
-
-<h2>권리관계와 점유</h2>
+<h2>물건 개요</h2>
+<p>사건번호는 창원지방법원 마산지원 2025타경20395, 담당은 경매4계입니다. 소재지는 경상남도 창원시 마산회원구 합성동 125-5 외 3필지 밀레온빌딩 4층 401호이고 도로명 주소는 합성옛길 126입니다. 물건 종별은 근린상가이며 토지와 건물을 일괄매각합니다. 매각기일은 2027년 1월 7일 목요일 오전 10시입니다.</p>
+<p>대지권은 53.39㎡로 대지 1,872.3㎡ 가운데 해당 지분이고 전유면적은 285.9㎡입니다. 1985년 10월 24일 사용승인된 지상 4층 건물의 4층이며, 공부상 제2종근린생활시설입니다. 옥상 펌프실 10㎡는 제시외 건물로 매각 대상에서 빠집니다. 대상지는 마산시외버스터미널 남측 상업지대로 북서측 소로와 남서측 도로에 접하며 차량 접근이 가능합니다.</p>
+<figure class="photo"><img src="../../assets/auction-2025ta20395/overview.png" alt="창원 마산회원구 합성동 밀레온빌딩 상가 경매 2025타경20395 물건 개요" loading="lazy"><figcaption>창원 마산회원구 합성동 밀레온빌딩 상가 물건 개요 인포그래픽입니다. 감정가·최저매각가격·면적·매각기일 등 공개자료 기준 기본 현황을 정리했습니다.</figcaption></figure>
+<h2>가격과 입찰 조건</h2>
+<p>감정평가액은 313,000,000원으로 리랩스감정평가가 2025년 3월 7일 가격시점 기준으로 평가했으며, 토지 30퍼센트와 건물 70퍼센트로 구성됩니다. 11차 기일 최저매각가격은 13,199,000원으로 감정가의 4퍼센트 수준이고 입찰보증금은 1,319,900원입니다. 1차 313,000,000원에서 9차 26,935,000원, 10차 18,855,000원이 차례로 유찰됐고, 다음 기일 최저가는 9,239,000원입니다.</p>
+<p>합성동 근린상가 매각사례는 최근 감정가 146,000,000원이 36,629,000원에 낙찰된 기록이 있습니다. 건물 노후도와 관리비, 활용 가능 업종을 함께 놓은 적정 입찰가는 상담에서 검토해 드립니다.</p>
+<figure class="photo"><img src="../../assets/auction-2025ta20395/price.png" alt="창원 마산회원구 합성동 밀레온빌딩 상가 경매 2025타경20395 가격 및 입찰 일정" loading="lazy"><figcaption>창원 마산회원구 합성동 밀레온빌딩 상가 가격과 입찰 조건 인포그래픽입니다. 감정가 대비 최저매각가격과 회차별 유찰 흐름을 정리했습니다.</figcaption></figure>
+<h2>권리분석에서 먼저 볼 부분</h2>
 <p>말소기준권리는 2022년 4월 22일 등기된 OO농협자산관리회사 근저당 252,000,000원이고, 배당요구종기일은 2025년 5월 16일입니다. 2018년 6월 15일 소유권이전 뒤 2025년 2월 20일 임의경매가 시작됐으며, 채권액 합계는 252,000,000원이고 임의경매 청구금액은 213,963,663원입니다.</p>
-<p>임차인 조사 내역은 없습니다. 상가건물임대차 현황서에도 해당 사항이 없고 전입세대주도 없어 보증금 인수 부담은 없는 것으로 보입니다. 관리비 체납액과 실제 점유는 현장에서 확인해야 합니다.</p>
+<p>임차인 조사 내역은 없습니다. 현장 조사는 폐문부재로 이뤄졌고, 내부에 집기와 비품 일부가 보였으나 대부분 공실로 조사됐습니다. 상가건물임대차 현황서에도 해당 사항이 없고 전입세대주도 없어 보증금 인수 부담은 없는 것으로 보입니다. 다만 실제 점유와 관리비 체납액은 현장에서 다시 확인하셔야 합니다.</p>
+<p>4층 최상층이고 1985년 준공된 건물로, 구조와 소방 설비, 승강기 유무와 계단 접근성을 꼼꼼히 봐야 합니다. 인근에 창원 무학구역 재건축과 합성2구역 재개발이 추진 중이어서 개발 계획도 함께 확인하시기 바랍니다.</p>
+<figure class="photo"><img src="../../assets/auction-2025ta20395/rights.png" alt="창원 마산회원구 합성동 밀레온빌딩 상가 경매 2025타경20395 권리분석 및 체크포인트" loading="lazy"><figcaption>창원 마산회원구 합성동 밀레온빌딩 상가 권리분석·체크포인트 인포그래픽입니다. 말소기준권리·배당요구종기일·임차인 현황 등 공개자료 기준 내용입니다.</figcaption></figure>
+<h2>입찰 전 확인 사항</h2>
+<p>매각물건명세서로 제시외 펌프실 제외 범위와 매각 조건, 관리비 부담을 확인하시기 바랍니다. 현장에서는 401호의 바닥과 천장, 누수와 곰팡이, 전기와 소방 설비, 냉난방 상태를 점검하셔야 합니다.</p>
+<p>285.9㎡ 공간을 활용할 수 있는 업종과 임대 수요, 마산시외버스터미널 상권의 유동 인구, 재개발 추진 현황도 함께 보셔야 합니다. 수리와 용도 변경 비용, 적정 입찰가는 상담 문의를 통해 확인하시길 권합니다.</p>
+<figure class="photo"><img src="../../assets/auction-2025ta20395/check.png" alt="창원 마산회원구 합성동 밀레온빌딩 상가 경매 2025타경20395 현장 확인 사항" loading="lazy"><figcaption>창원 마산회원구 합성동 밀레온빌딩 상가 현장 확인 사항 인포그래픽입니다. 매각물건명세서와 현장에서 확인할 항목을 정리했습니다.</figcaption></figure>
 
+<h2>핵심 체크포인트</h2>
 <div class="point-grid">
 <div class="point"><b>01 임차인·점유</b><p>조사된 임차내역 없음·공실 — 실제 점유와 관리비 체납액을 확인합니다.</p></div>
 <div class="point"><b>02 제시외 건물</b><p>옥상 펌프실 10㎡ 매각제외 — 제외 범위와 매각 조건을 확인합니다.</p></div>
@@ -85,13 +97,14 @@ footer{background:#123428;color:#fff}.foot{min-height:145px;display:grid;grid-te
 <div class="point"><b>06 개발 계획</b><p>창원 무학구역 재건축과 합성2구역 재개발 추진 현황을 확인합니다.</p></div>
 </div>
 
-<h2>가격과 입찰 판단</h2>
-<p>감정평가액 313,000,000원(토지 30%, 건물 70%)에서 열 차례 유찰되어 11차 기일 최저매각가격은 13,199,000원(감정가의 4%)입니다. 1차 313,000,000원에서 9차 26,935,000원, 10차 18,855,000원이 차례로 유찰됐고, 12차 기일 최저가는 9,239,000원이 예정되어 있습니다. 합성동 근린상가 매각사례는 최근 감정가 146,000,000원이 36,629,000원(25.09%)에 낙찰됐습니다.</p>
-
 <div class="notice"><strong>경매정보 안내</strong><br>
 2026년 12월 24일 옥션원 공개자료를 기준으로 작성했습니다. 법원경매정보(courtauction.go.kr)가 시스템 작업 중이어서 법원 매각공고와의 교차확인은 완료하지 못했습니다. 
+본 글은 2026.12.24 옥션원 조회 기준 공개 자료로 작성한 참고자료입니다. 매각기일과 최저매각가격, 권리관계는 법원 매각공고와 매각물건명세서로 다시 확인하시기 바랍니다.<br>
+
 본 페이지의 면적은 제공자료에 기재된 제곱미터(㎡) 기준으로 표시합니다. 경매 일정과 물건현황은 변경될 수 있으므로 실제 입찰 전 최신 법원자료와 현장상태를 다시 확인하시기 바랍니다.</div>
 
+<h2>새온누리부동산 상담 안내</h2>
+<p>새온누리부동산공인중개사사무소는 부산, 울산, 경남, 경북의 공장, 창고, 토지, 상가 매매와 임대, 아파트와 주택, 빌라 경매, 공매 상담을 진행합니다. 적정 입찰가와 예상 배당, 인수 부담 계산과 매수신청대리 접수까지 함께 검토해 드립니다.</p>
 <div class="cta"><div><h2>창원 합성동 상가경매 상담</h2><p>사건번호 2025타경20395 · 2027.01.07 매각기일 · 11차 1,320만 원</p></div><a href="tel:0553748953">055-374-8953~4</a></div>
 <div class="intake-link">관심 물건의 권리분석·현장 확인·적정 입찰가 상담이 필요하시면 새온누리부동산공인중개사사무소에 <a href="/saeonnuri/intake/">온라인 매물·상담 접수</a> 또는 전화 055-374-8953~4로 문의해 주세요.</div>
 </div></section>
